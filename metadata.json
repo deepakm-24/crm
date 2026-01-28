@@ -1,0 +1,8 @@
+{
+  "name": "SmartCRM",
+  "description": "An AI-powered CRM for freelancers and small teams featuring lead scoring, automated email generation, and a Kanban sales pipeline.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
